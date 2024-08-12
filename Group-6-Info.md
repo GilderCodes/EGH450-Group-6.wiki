@@ -5,4 +5,4 @@ Here you will find all the links to the libraries we used for this project. The 
 
 The following are custom libraries built from scratch to assist in the development of the project.
 
-* Operator Interfaces
+* [Operator Interfaces](https://github.com/GilderCodes/operator_interfaces)
